@@ -1,2 +1,5 @@
 .env
 .venv
+practice_440hz.wav
+__pycache__/
+*.pyc
