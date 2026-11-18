@@ -103,7 +103,7 @@ def run_audio_pipeline(title: str, people: str, audio) -> str:
             text += f"\n\n_(응답 meeting_id={meeting_id})_"
         return text
     except(requests.RequestException, ValueError, KeyError) as e:
-                return f"서버 통신 오류: {e}"
+        return f"서버 통신 오류: {e}"
 
 
 with gr.Blocks(title="Gradio Tabs 예제") as demo:
